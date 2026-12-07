@@ -5,7 +5,7 @@
 
 
 ## 2. Github連結
-
+https://github.com/chengyou1126/1151VR-HW7-414262040-HSIEH-CHENG-YU/blob/main/README.md
 
 
 ## 3. Youtube連結
