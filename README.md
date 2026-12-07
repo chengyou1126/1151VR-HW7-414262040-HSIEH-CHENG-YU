@@ -1,11 +1,11 @@
 # 1151VR-HW7
 
 ## 1. 專案截圖
-
+<img width="911" height="432" alt="image" src="https://github.com/user-attachments/assets/a9677a82-2750-44e7-87ce-9d872578a4d4" />
 
 
 ## 2. Github連結
-https://github.com/chengyou1126/1151VR-HW7-414262040-謝承佑/blob/main/README.md
+
 
 
 ## 3. Youtube連結
